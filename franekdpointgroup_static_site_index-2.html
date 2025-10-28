@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dpointgroup — How We Work | Company Blog</title>
+  <meta name="description" content="Dpointgroup — company blog. Learn how we work, manage projects, and build a creative environment in Barcelona." />
+  <style>
+    :root{--bg:#f7f7f9;--card:#ffffff;--muted:#6b7280;--accent:#0f6fff;--accent-2:#1f9d8a}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0b1220}
+    header{background:#fff;border-bottom:1px solid #e6e8eb;position:sticky;top:0;z-index:10}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;display:inline-block}
+    .site-title{font-size:20px;font-weight:700;margin:0}
+    nav{margin-top:8px}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+    .nav-links a{color:var(--muted);text-decoration:none;font-weight:600;cursor:pointer}
+    .nav-links a:hover{color:var(--accent)}
+    .hero{background:linear-gradient(90deg, rgba(15,111,255,0.07), rgba(31,157,138,0.05));padding:28px;border-radius:10px;margin:18px 0}
+    .hero h1{margin:0;font-size:28px}
+    .layout{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(15,15,20,0.03);}
+    .post{margin-bottom:18px}
+    .post h2{margin:0 0 8px 0;font-size:20px}
+    .post p.meta{margin:0 0 10px 0;color:var(--muted);font-size:13px}
+    .post p.excerpt{margin:0;color:#262936}
+    aside .widget{margin-bottom:18px}
+    .footer{margin-top:32px;padding:22px;text-align:center;color:var(--muted);font-size:14px}
+    .tag{display:inline-block;background:#eef6ff;color:var(--accent);padding:6px 8px;border-radius:20px;font-weight:600;font-size:12px;margin-right:8px}
+    .team-list{display:flex;gap:12px;flex-wrap:wrap}
+    .team-card{display:flex;gap:10px;align-items:center}
+    .avatar{width:48px;height:48px;border-radius:8px;background:#e9eefb;display:inline-block;flex-shrink:0}
+    @media (max-width:900px){.layout{grid-template-columns:1fr} .container{padding:16px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dpointgroup logo">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#0f6fff"/>
+                <stop offset="1" stop-color="#1f9d8a"/>
+              </linearGradient>
+            </defs>
+            <rect rx="18" width="100" height="100" fill="url(#g1)"/>
+            <path d="M30 65 L30 35 L45 35 L45 50 L60 50 L60 65 z" fill="#fff"/>
+            <circle cx="72" cy="30" r="9" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="site-title">Dpointgroup</h1>
+          <div style="color:var(--muted);font-size:13px">Technology • Marketing • Recruitment — discover our world</div>
+        </div>
+      </div>
+      <nav>
+        <div class="nav-links">
+          <a onclick="scrollToSection('home')">Home</a>
+          <a onclick="scrollToSection('about')">About Us</a>
+          <a onclick="scrollToSection('team')">Team</a>
+          <a onclick="scrollToSection('contact')">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero">
+      <h1>Welcome to Dpointgroup — discover how we work</h1>
+      <p style="color:var(--muted);margin-top:8px">From Barcelona to the world — our passion for marketing, technology, and communication drives innovative projects that inspire and deliver real results.</p>
+    </section>
+
+    <div class="layout">
+      <div>
+        <div class="card">
+          <article class="post" id="post-1">
+            <h2>A day at Dpointgroup</h2>
+            <p class="meta">By: Editorial Team • October 10, 2025 • Work Culture</p>
+            <p class="excerpt">Dpointgroup is where technology meets creativity. Our days begin with team meetings where we share ideas and progress. We believe every project starts with communication and positive energy. Collaboration, development, and responsibility — both to clients and each other — are the pillars of our work.</p>
+          </article>
+
+          <article class="post" id="post-2">
+            <h2>Our projects: from marketing to multimedia</h2>
+            <p class="meta">By: Creative Team • September 27, 2025 • Projects</p>
+            <p class="excerpt">From advertising campaigns to SEO, social media, and event organization. Every project at Dpointgroup is unique, but they all share one thing — a team of passionate specialists. We rely on innovative tools, analytics, and creativity to deliver measurable value for our clients.</p>
+          </article>
+
+          <article class="post" id="post-3">
+            <h2>Why join us</h2>
+            <p class="meta">By: HR • August 5, 2025 • Careers</p>
+            <p class="excerpt">Dpointgroup is a place where interns and experienced professionals work side by side. We give space for learning, experimenting, and growing. Our internship and training programs offer a real chance to participate in international projects supported by mentors with industry experience.</p>
+          </article>
+        </div>
+
+        <div class="card" id="about" style="margin-top:18px">
+          <h3>About Dpointgroup</h3>
+          <p style="color:var(--muted)">Dpointgroup, founded by Daniel Gustavo Bukin and based in Barcelona, has been supporting clients since 2002 in marketing, communication, technology, and training. We started as a small team and have grown into an international company working with brands across Europe. Our mission is to connect people, ideas, and technology to achieve real impact.</p>
+          <p style="color:var(--muted)">Our core activities are built on three pillars: <strong>Online Solutions</strong>, <strong>Marketing & Communications</strong>, and <strong>Resourcing & Education</strong>. This allows us to deliver complete solutions — from brand strategy and technical execution to talent development.</p>
+          <p style="color:var(--muted)">We believe passion and engagement are the keys to success. Our modernized office in a friendly part of Barcelona is easily accessible by public transport. Clean, comfortable, and ideal for networking enthusiasts — Dpointgroup offers an inspiring workplace full of energy, collaboration, and innovation.</p>
+          <div style="margin-top:10px">
+            <span class="tag">Online Solutions</span>
+            <span class="tag">Marketing & Communications</span>
+            <span class="tag">Resourcing & Education</span>
+          </div>
+        </div>
+
+        <div class="card" id="contact" style="margin-top:18px">
+          <h3>Contact</h3>
+          <p style="color:var(--muted);margin:0 0 8px 0">Get in touch — we’ll be happy to answer your questions and discuss cooperation opportunities.</p>
+          <p style="margin:6px 0"><strong>Email:</strong> info@dpointgroup.com</p>
+          <p style="margin:6px 0"><strong>Phone:</strong> (+34) 902 010 716 / (+34) 625 766 008</p>
+          <p style="margin:6px 0"><strong>Address:</strong> Carrer de Pere IV, 51, Floor 0, Office 3, 08018 Barcelona, Spain</p>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card" id="team" style="margin-top:18px">
+          <h4>Our Team</h4>
+          <div class="team-list">
+            <div class="team-card">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div style="font-weight:700">Daniel Gustavo Bukin</div>
+                <div style="color:var(--muted);font-size:13px">Founder • CEO</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="footer">
+      © 2025 Dpointgroup — All rights reserved. This blog is informational and promotional. Domain name: Franekdpointgroup.
+    </div>
+  </main>
+
+  <script>
+    function scrollToSection(id){
+      const el=document.getElementById(id);
+      if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}
+    }
+  </script>
+</body>
+</html>
